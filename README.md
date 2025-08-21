@@ -26,7 +26,7 @@ Estas são as tecnologias que venho estudando e aplicando em meus projetos:
     * Frameworks/Libs: `React.js`, `Next.js`
     * Estilização: `CSS3`, `Sass`, `Tailwind CSS`, `Styled-Components`
 * **Back-end:**
-    * Linguagens: `Node.js`, `TypeScript` (e explorando `Java` ou `Python`)
+    * Linguagens:`C`,`C#`, `Node.js`, `TypeScript` (e explorando `Java` E `Python`)
     * Frameworks: `Express.js`, `NestJS`
     * APIs: `REST`, `GraphQL`
 * **Banco de Dados:**
